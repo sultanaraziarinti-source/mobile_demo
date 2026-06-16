@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">self_practice_001</string>
+    <string name="holding_hint">Enter holding number...</string>
+    <string name="flat_hint">Enter number of flats...</string>
+    <string name="floor_hint">Enter number of floors...</string>
+
+    <string name="button_label">save</string>
+</resources>
